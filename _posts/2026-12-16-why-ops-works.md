@@ -269,7 +269,7 @@ KT와 KIA 두 팀만 보면 출루율에 1.8을 곱한 쪽이 훨씬 잘 맞았�
 앞뒤 타자가 서로 덕을 보니 출루율에 장타율을 곱하자는 얘기가 나왔는데, 막상 타자 한 명의 몫을 구하려니 바로 그 이유로 둘을 따로 떼어 더하게 됐다는 게 재미있다.
 
 [^gu]: KBO 기록실 [구자욱의 2026년 정규시즌 성적](https://www.koreabaseball.com/Record/Player/HitterDetail/Total.aspx?playerId=62404). 출루율은 227/496, 장타율은 244/420이다.
-[^bra]: Dick Cramer & Pete Palmer, [“The Batter’s Run Average,”](https://sabr.org/journal/article/the-batters-run-average/) *Baseball Research Journal*, 1974. 3편에서는 출루율 분모에 희생플라이를 넣지 않고 도루와 도루 실패를 반영했다. 구자욱은 $$B=(156+66+5+6/2-2)/491\times244/420$$이고 기여 득점은 $$491(B-0.7B^2)$$이다.
+[^bra]: Dick Cramer & Pete Palmer, [“The Batter’s Run Average,”](https://sabr.org/journal/article/the-batters-run-average/) *Baseball Research Journal*, 1974. 3편에서는 출루율 분모에 희생플라이를 넣지 않고 도루와 도루 실패를 반영했다. 구자욱은 $$B=\frac{156+66+5+6/2-2}{491}\times\frac{244}{420}$$이고 기여 득점은 $$491(B-0.7B^2)$$이다.
 [^again]: Dick Cramer & Pete Palmer, [“Clutch Hitting Revisited,”](https://sabr.org/journal/article/clutch-hitting-revisited/) *Baseball Research Journal*, 2008. 1957~2007년 경기 후반 접전 때의 타격 성적을 비교한 대목이다. 선수별로 클러치 히팅이 반복되는지 볼 때는 승리확률 변화와 선형 가중치를 썼다.
 [^nc]: [9월 22일 대구 NC–삼성 경기 기록](https://www.koreabaseball.com/Schedule/GameCenter/Main.aspx?gameDate=20260922&gameId=20260922NCSS0&section=REVIEW)과 [KBO 경기 기사](https://www.koreabaseball.com/MediaNews/News/BreakingNews/View.aspx?bdSe=62400). 이날 삼성의 3번 타자가 구자욱, 4번 타자가 디아즈였다.
 [^palmer]: Pete Palmer, [“Why OPS Works,”](https://sabr.org/journal/article/why-ops-works/) *Baseball Research Journal*, Fall 2019. 1920년 루스의 성적과 모의 경기, 1978년까지 OPS로 옮겨 갔다는 얘기는 팔머의 회고다. 표의 평균 타선은 팔머가 적은 루스 아홉 명의 경기당 득점과 증가분을 가지고 14.11 − 10.12 = 3.99점으로 역산했다. 루스 한 명을 넣은 타선은 여기에 0.79점을 더했다. 11.1점은 한 명씩 바꿀 때마다 같은 만큼 늘어난다고 가정해 본 값이다.
